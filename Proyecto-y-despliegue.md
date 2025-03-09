@@ -7,10 +7,10 @@ El primer objetivo sería, desplegar una página estática completa, incluyendo 
 ## Entorno y herramientas de desarrollo
 
 La página ya está desplegada en [https://qtech-es.deno.dev/](https://qtech-es.deno.dev/). 
-El proyecto está desarrollado con [Deno fresh](https://fresh.deno.dev/docs/introduction) y el proyecto está disponible en github, este es el link del proyecto [qtech-es](git@github.com:fidelvc/qtech-es-with-fresh.git)
+El proyecto está desarrollado con [Deno fresh](https://fresh.deno.dev/docs/introduction) y el proyecto está disponible en github, este es el link del proyecto [qtech-es en github](https://github.com/fidelvc/qtech-es-with-fresh)
 
 ### Instalación
 
-1. Instala Deno y dentro del proyecto bastará con ejecutar "deno task start" para ver el preview en un servidor local.
-2. Según la configuración de deno deploy, una vez realizado un push este debería de desplegar los cambios en deno deploy.
+1. Instala Deno y dentro del proyecto bastará con ejecutar ``deno task start`` para ver el preview en un servidor local.
+2. El proyecto ya se ha desplegado y en teoría, tenemos dos modos de subir los cambios: Primero, con el comando "deployctl deploy". Segundo realizando un push en main (pendiente de comprobar este método)
 
