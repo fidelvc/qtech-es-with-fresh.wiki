@@ -12,5 +12,5 @@ El proyecto está desarrollado con [Deno fresh](https://fresh.deno.dev/docs/intr
 ### Instalación
 
 1. Instala Deno y dentro del proyecto bastará con ejecutar ``deno task start`` para ver el preview en un servidor local.
-2. El proyecto ya se ha desplegado y en teoría, tenemos dos modos de subir los cambios: Primero, con el comando "deployctl deploy". Segundo realizando un push en main (pendiente de comprobar este método)
+2. El proyecto ya se ha desplegado y en teoría, tenemos dos modos de subir los cambios: Primero, con el comando ``deployctl deploy``. Segundo realizando un push en main (pendiente de comprobar este método)
 
